@@ -7,5 +7,6 @@
 - react
 - nextjs
 - tailwindcss
+- shadcn/ui
 - vercel
 - figma
