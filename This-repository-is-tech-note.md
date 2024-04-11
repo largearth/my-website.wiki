@@ -10,3 +10,8 @@
 - shadcn/ui
 - vercel
 - figma
+- typescript
+
+package
+
+- prettier-plugin-tailwindcss
